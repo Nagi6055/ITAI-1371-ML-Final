@@ -5,9 +5,17 @@
 
 
 3.	PERSONAL REFLECTION – (MARCUS)
-During the midterm my role was code auditing, verifying that  the notebook ran in an independent environment, and keeping the team on schedule. I did that work, but because nothing was written down, it did not show up anywhere in what we turned in.  That is a big reason I decided to work through a full version of the final on my own. 
-Auditing and verification are things I am naturally drawn to. Part of that comes from my interest in cybersecurity, where you do not just trust that something works, you check it. In the Air  Force, I served as a Munitions Systems Journeyman, which is a fancy way of saying I built  bombs and missiles. That work gave me a lot of practice with audits and a very fine attention to detail. In this project that meant re-running cells from a clean kernel, checking that the validation and test sets were never used during training, and making sure the metrics in the comparison  table matched what the notebook actually output. 
-For the final, I worked through the full pipeline myself: the midterm scaling fixes, a stratified 70/15/15 split, six models (Logistic Regression, Decision Tree, Random Forest, XGBoost, KNN, and SVC), a retraining rule for overfitting, and both a soft-voting ensemble and a Bayesian ensemble. Training six models is not hard by itself, but keeping everything organized so the comparison was fair took more attention than I expected. The result that stuck with me most was  how clearly the evaluation showed the difference between a stable model and an overfit one. In my run, Logistic Regression was the strongest model, with a test ROC-AUC of 0.847, while KNN was the weakest. The unpruned Decision Tree made the overfitting problem obvious: it  reached a training F1 of 0.995 but only 0.469 on the test set.
+During the midterm my role was code auditing, verifying that  the notebook ran in an independent environment, and keeping the team on schedule. I did that work, but because nothing was 
+written down, it did not show up anywhere in what we turned in.  That is a big reason I decided to work through a full version of the final on my own. 
+Auditing and verification are things I am naturally drawn to. Part of that comes from my interest in cybersecurity, where you do not just trust that something works, you check it. 
+In the Air  Force, I served as a Munitions Systems Journeyman, which is a fancy way of saying I built  bombs and missiles. That work gave me a lot of practice with audits and a very 
+fine attention to detail. In this project that meant re-running cells from a clean kernel, checking that the validation and test sets were never used during training, and making sure 
+the metrics in the comparison  table matched what the notebook actually output. 
+For the final, I worked through the full pipeline myself: the midterm scaling fixes, a stratified 70/15/15 split, six models (Logistic Regression, Decision Tree, Random Forest, 
+XGBoost, KNN, and SVC), a retraining rule for overfitting, and both a soft-voting ensemble and a Bayesian ensemble. Training six models is not hard by itself, but keeping everything 
+organized so the comparison was fair took more attention than I expected. The result that stuck with me most was  how clearly the evaluation showed the difference between a stable model 
+and an overfit one. In my run, Logistic Regression was the strongest model, with a test ROC-AUC of 0.847, while KNN was the weakest. The unpruned Decision Tree made the overfitting 
+problem obvious: it  reached a training F1 of 0.995 but only 0.469 on the test set.
 
 4.	DISCUSSION OF IMPROVEMENT AND LEARNING - (NAME)
 
