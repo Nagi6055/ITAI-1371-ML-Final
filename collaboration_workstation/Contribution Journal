@@ -1,8 +1,10 @@
 1. [NAME]
     [text]
 
-2. [NAME]
-    [text]
+2. [MARCUS]
+For the final I was responsible for the personal reflection of the reflection journal and auditing submitted project documents. 
+Separately, I built my own independent version of the full final. That work included the midterm corrections, with before-and-after scaling plots; a stratified 70/15/15 split; six models (Logistic Regression, Decision Tree, Random Forest, XGBoost, KNN, and SVC) with RandomOverSampler placed inside the pipelines; a retraining rule for overfitting; a soft-voting ensemble and a Bayesian ensemble; a Model Discussion spreadsheet; an analysis report; and a four-slide deck. That independent version is not the work the team is uploading.
+Note: My individual work used different data than the team's submitted analysis, so the results I reflect on here may differ from those in the team's report and slides.
 
 3. [NAME]
     [text]
