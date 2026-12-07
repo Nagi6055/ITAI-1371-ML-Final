@@ -6,8 +6,9 @@ The project overall helped us develop a better understanding of the machine lear
 classification models there is. This also provides an opportunity of putting what we learn throughout this course.
 
 
-2.	DESCRIPTION OF EXPIRIENCE/TOPIC - (NAME)
-
+2.	DESCRIPTION OF EXPIRIENCE/TOPIC - (Safa)
+My experience with this project covered the complete machine-learning process. During the midterm, I prepared the Telco Customer Churn data by cleaning missing values, creating new features, encoding categories, scaling numerical variables, and balancing the training data. For the final, I developed my own version of the classification workflow using a 70/15/15 data split, trained and compared the required models, evaluated their validation and test performance, and worked with ensemble methods.
+This project helped me understand how data preparation affects model performance and why several metrics must be considered when selecting the best model. I learned that high accuracy alone does not guarantee that a model will correctly identify customers likely to churn. I also gained experience working independently while sharing results, reviewing deliverables, and supporting my team.
 
 3.	PERSONAL REFLECTION – (MARCUS)
 During the midterm my role was code auditing, verifying that  the notebook ran in an independent environment, and keeping the team on schedule. I did that work, but because nothing was 
