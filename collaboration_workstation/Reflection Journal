@@ -23,8 +23,11 @@ organized so the comparison was fair took more attention than I expected. The re
 and an overfit one. In my run, Logistic Regression was the strongest model, with a test ROC-AUC of 0.847, while KNN was the weakest. The unpruned Decision Tree made the overfitting 
 problem obvious: it  reached a training F1 of 0.995 but only 0.469 on the test set.
 
-4.	DISCUSSION OF IMPROVEMENT AND LEARNING - (NAME)
-
+4.	DISCUSSION OF IMPROVEMENT AND LEARNING - (JENNIFER)
+If there’s an area of improvement where we must complete this project again there could be a possible chance in learning and using the hyperparameter tuning, methods for handling 
+imbalanced datasets, and the feature selections. Also exploring the different techniques like using the cross validations with the different ensemble methods to know if they could 
+improve the model’s performance and being able to analyze the datasets. Lastly, the other area I think will be good to improve and learn to use more of is the ability to interpret the 
+machine learning results more in depth and more properly with technical findings with anyone without any technical backgrounds.
 
 5.	CONCLUSION - (JENNIFER)
 Overall, this final project with the Telco Customer Churn, is a valuable learning experience that can help connect the theoretical concepts of machine learning with the practical 
