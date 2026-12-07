@@ -26,4 +26,7 @@ problem obvious: it  reached a training F1 of 0.995 but only 0.469 on the test s
 
 
 5.	CONCLUSION - (JENNIFER)
-
+Overall, this final project with the Telco Customer Churn, is a valuable learning experience that can help connect the theoretical concepts of machine learning with the practical 
+applications. It helped strengthen the process of understanding of classification of algorithms , model evaluations, data processing, and the ensemble learning. It also showed the 
+importance of choosing the correct evaluation metrics and following the structures of machine learning methodology. In all we hope to continue to improve our programming skills, 
+analyzing data, and most importantly machine learning skills and apply them to the real world problems.
