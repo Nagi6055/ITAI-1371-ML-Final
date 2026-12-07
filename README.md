@@ -7,7 +7,7 @@ https://www.kaggle.com/datasets/blastchar/telco-customer-churn
 This repository holds the past midterm assignments grabbing a dataset from Kaggle that has a dataset and will now focus on the Final Exam aspect of machine learning.
 
 ## Project Objective 
-(In Progress)
+This Final exam project uses machine learning(ML) to help predict if telecommunications customers are to continue or discontinue
 
 Summary(Midterm):This project will mainly focus on the prediction of the customer churns in the
 telecommunications area using the machine learning methods that we have learned.
